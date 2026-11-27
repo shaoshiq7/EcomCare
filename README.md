@@ -13,6 +13,10 @@ EcomCare handles consumer product inquiries, order tracking, policy questions, a
 
 The nine specialists are order (`order_agent`), after-sales (`after_sales`), policy (`policy_agent`), logistics (`logistics`), account (`account`), payment (`payment`), product (`product`), shopping cart (`cart`), and complaint (`complaint`).
 
+## Example of running screenshots
+<img width="1618" height="990" alt="image" src="https://github.com/user-attachments/assets/fd830028-7d1e-41a1-96fa-3ce272208880" />
+
+
 ## Technology Stack and Structure
 
 Python 3.12/3.13 · FastAPI · LangGraph · Qwen · PostgreSQL · Redis Stack · Qdrant · Celery/RabbitMQ · React/TypeScript/Vite
