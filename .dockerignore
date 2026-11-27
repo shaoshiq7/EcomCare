@@ -1,0 +1,10 @@
+.git
+.env
+.venv
+frontend/node_modules
+**/__pycache__
+**/.pytest_cache
+**/.ruff_cache
+**/.coverage
+data/ecomcare/jddc*
+work

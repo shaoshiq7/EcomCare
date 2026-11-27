@@ -1,0 +1,19 @@
+{"id": "synthetic-intent-001", "origin": "synthetic", "source_id": "ecomcare-smoke-v1:1", "query": "请替我查询一下订单SN820001的最新状态", "expected_intents": [{"primary": "ORDER", "action": "QUERY"}]}
+{"id": "synthetic-intent-002", "origin": "synthetic", "source_id": "ecomcare-smoke-v1:2", "query": "我想修改订单SN820002的收货地址", "expected_intents": [{"primary": "ORDER", "action": "MODIFY"}]}
+{"id": "synthetic-intent-003", "origin": "synthetic", "source_id": "ecomcare-smoke-v1:3", "query": "请帮忙取消订单SN820003", "expected_intents": [{"primary": "ORDER", "action": "CANCEL"}]}
+{"id": "synthetic-intent-004", "origin": "synthetic", "source_id": "ecomcare-smoke-v1:4", "query": "订单SN820004我想申请退款", "expected_intents": [{"primary": "AFTER_SALES", "action": "APPLY"}]}
+{"id": "synthetic-intent-005", "origin": "synthetic", "source_id": "ecomcare-smoke-v1:5", "query": "请问退款到账通常需要多久呢", "expected_intents": [{"primary": "AFTER_SALES", "action": "CONSULT"}]}
+{"id": "synthetic-intent-006", "origin": "synthetic", "source_id": "ecomcare-smoke-v1:6", "query": "请说明贵店的七天无理由退货政策细则", "expected_intents": [{"primary": "POLICY", "action": "CONSULT"}]}
+{"id": "synthetic-intent-007", "origin": "synthetic", "source_id": "ecomcare-smoke-v1:7", "query": "请帮我看看订单SN820005的包裹物流到哪里了", "expected_intents": [{"primary": "LOGISTICS", "action": "QUERY"}]}
+{"id": "synthetic-intent-008", "origin": "synthetic", "source_id": "ecomcare-smoke-v1:8", "query": "能查一下我当前的会员等级和账户信息吗", "expected_intents": [{"primary": "ACCOUNT", "action": "QUERY"}]}
+{"id": "synthetic-intent-009", "origin": "synthetic", "source_id": "ecomcare-smoke-v1:9", "query": "我需要修改账户的登录密码", "expected_intents": [{"primary": "ACCOUNT", "action": "MODIFY"}]}
+{"id": "synthetic-intent-010", "origin": "synthetic", "source_id": "ecomcare-smoke-v1:10", "query": "刚才付款失败了该如何处理呀", "expected_intents": [{"primary": "PAYMENT", "action": "QUERY"}]}
+{"id": "synthetic-intent-011", "origin": "synthetic", "source_id": "ecomcare-smoke-v1:11", "query": "请查询这款商品现在是否有库存", "expected_intents": [{"primary": "PRODUCT", "action": "QUERY"}]}
+{"id": "synthetic-intent-012", "origin": "synthetic", "source_id": "ecomcare-smoke-v1:12", "query": "我想比较这两个商品的参数区别", "expected_intents": [{"primary": "PRODUCT", "action": "COMPARE"}]}
+{"id": "synthetic-intent-013", "origin": "synthetic", "source_id": "ecomcare-smoke-v1:13", "query": "请替我查看一下购物车里面有哪些商品", "expected_intents": [{"primary": "CART", "action": "QUERY"}]}
+{"id": "synthetic-intent-014", "origin": "synthetic", "source_id": "ecomcare-smoke-v1:14", "query": "请把蓝色耳机SKU8201加入购物车", "expected_intents": [{"primary": "CART", "action": "ADD"}]}
+{"id": "synthetic-intent-015", "origin": "synthetic", "source_id": "ecomcare-smoke-v1:15", "query": "请将购物车里的耳机SKU8202移除", "expected_intents": [{"primary": "CART", "action": "REMOVE"}]}
+{"id": "synthetic-intent-016", "origin": "synthetic", "source_id": "ecomcare-smoke-v1:16", "query": "我想正式提交投诉，客服态度太恶劣了", "expected_intents": [{"primary": "COMPLAINT", "action": "APPLY"}]}
+{"id": "synthetic-intent-017", "origin": "synthetic", "source_id": "ecomcare-smoke-v1:17", "query": "请查询一下我昨天提交的投诉处理进度", "expected_intents": [{"primary": "COMPLAINT", "action": "QUERY"}]}
+{"id": "synthetic-intent-018", "origin": "synthetic", "source_id": "ecomcare-smoke-v1:18", "query": "先查订单SN820006的状态，另外请说明七天退货政策", "expected_intents": [{"primary": "ORDER", "action": "QUERY"}, {"primary": "POLICY", "action": "CONSULT"}]}
+{"id": "synthetic-intent-019", "origin": "synthetic", "source_id": "ecomcare-smoke-v1:19", "query": "请查询我的订单状态，我暂时没有提供订单号", "expected_intents": [{"primary": "ORDER", "action": "QUERY"}], "needs_clarification": true}

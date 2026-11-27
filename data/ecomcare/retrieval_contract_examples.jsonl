@@ -1,0 +1,3 @@
+{"id": "synthetic-rag-001", "origin": "synthetic", "source_id": "ecomcare-rag-fixture:1", "query": "拆封后仍可申请无理由退货吗", "relevant_ids": ["fixture-policy-return"]}
+{"id": "synthetic-rag-002", "origin": "synthetic", "source_id": "ecomcare-rag-fixture:2", "query": "发货前修改收货地址与取消订单有什么要求", "relevant_ids": ["fixture-policy-address", "fixture-policy-cancel"]}
+{"id": "synthetic-rag-003", "origin": "synthetic", "source_id": "ecomcare-rag-fixture:3", "query": "退款审核后原路返还需要几个工作日", "relevant_ids": ["fixture-policy-refund"]}

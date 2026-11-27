@@ -1,0 +1,52 @@
+{
+  "project": "EcomCare",
+  "kind": "intent",
+  "engine": "validate",
+  "status": "validated_only",
+  "timestamp_utc": "2026-11-27T06:07:04.346837+00:00",
+  "dataset": "intent_smoke.jsonl",
+  "dataset_sha256": "21deed8e9184b99261dd2f36244a3f5a1ecd933dba30560ea5182fbf46ae45ea",
+  "validation": {
+    "total": 19,
+    "origins": {
+      "synthetic": 19
+    },
+    "domain_coverage": {
+      "ACCOUNT": 2,
+      "AFTER_SALES": 2,
+      "CART": 3,
+      "COMPLAINT": 2,
+      "LOGISTICS": 1,
+      "ORDER": 5,
+      "PAYMENT": 1,
+      "POLICY": 2,
+      "PRODUCT": 2
+    },
+    "sub_intent_coverage": {
+      "ACCOUNT/MODIFY": 1,
+      "ACCOUNT/QUERY": 1,
+      "AFTER_SALES/APPLY": 1,
+      "AFTER_SALES/CONSULT": 1,
+      "CART/ADD": 1,
+      "CART/QUERY": 1,
+      "CART/REMOVE": 1,
+      "COMPLAINT/APPLY": 1,
+      "COMPLAINT/QUERY": 1,
+      "LOGISTICS/QUERY": 1,
+      "ORDER/CANCEL": 1,
+      "ORDER/MODIFY": 1,
+      "ORDER/QUERY": 3,
+      "PAYMENT/QUERY": 1,
+      "POLICY/CONSULT": 2,
+      "PRODUCT/COMPARE": 1,
+      "PRODUCT/QUERY": 1
+    },
+    "missing_sub_intents": [],
+    "duplicate_check": "passed",
+    "prompt_overlap_check": "passed",
+    "leakage_limit": "Exact normalized query, source ID and dialogue ID only; human review still required."
+  },
+  "limitations": [
+    "Synthetic smoke cases are regression fixtures; interpret scores within the recorded dataset and engine scope."
+  ]
+}

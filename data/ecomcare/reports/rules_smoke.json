@@ -1,0 +1,431 @@
+{
+  "project": "EcomCare",
+  "kind": "intent",
+  "engine": "rules",
+  "status": "measured",
+  "timestamp_utc": "2026-11-27T06:05:48.849792+00:00",
+  "dataset": "intent_smoke.jsonl",
+  "dataset_sha256": "21deed8e9184b99261dd2f36244a3f5a1ecd933dba30560ea5182fbf46ae45ea",
+  "validation": {
+    "total": 19,
+    "origins": {
+      "synthetic": 19
+    },
+    "domain_coverage": {
+      "ACCOUNT": 2,
+      "AFTER_SALES": 2,
+      "CART": 3,
+      "COMPLAINT": 2,
+      "LOGISTICS": 1,
+      "ORDER": 5,
+      "PAYMENT": 1,
+      "POLICY": 2,
+      "PRODUCT": 2
+    },
+    "sub_intent_coverage": {
+      "ACCOUNT/MODIFY": 1,
+      "ACCOUNT/QUERY": 1,
+      "AFTER_SALES/APPLY": 1,
+      "AFTER_SALES/CONSULT": 1,
+      "CART/ADD": 1,
+      "CART/QUERY": 1,
+      "CART/REMOVE": 1,
+      "COMPLAINT/APPLY": 1,
+      "COMPLAINT/QUERY": 1,
+      "LOGISTICS/QUERY": 1,
+      "ORDER/CANCEL": 1,
+      "ORDER/MODIFY": 1,
+      "ORDER/QUERY": 3,
+      "PAYMENT/QUERY": 1,
+      "POLICY/CONSULT": 2,
+      "PRODUCT/COMPARE": 1,
+      "PRODUCT/QUERY": 1
+    },
+    "missing_sub_intents": [],
+    "duplicate_check": "passed",
+    "prompt_overlap_check": "passed",
+    "leakage_limit": "Exact normalized query, source ID and dialogue ID only; human review still required."
+  },
+  "limitations": [
+    "Synthetic smoke cases are regression fixtures; interpret scores within the recorded dataset and engine scope."
+  ],
+  "results": {
+    "total": 19,
+    "passed": 14,
+    "strict_case_accuracy": 0.7368421052631579,
+    "intent_set_accuracy": 0.7894736842105263,
+    "slot_value_recall": null,
+    "definition": "A case passes only when the intent/action set, labelled slot values and optional clarification flag all match.",
+    "details": [
+      {
+        "id": "synthetic-intent-001",
+        "expected": [
+          [
+            "ORDER",
+            "QUERY"
+          ]
+        ],
+        "predicted": [
+          [
+            "ORDER",
+            "QUERY"
+          ]
+        ],
+        "intent_set_match": true,
+        "slot_value_matches": {},
+        "clarification_match": true,
+        "passed": true
+      },
+      {
+        "id": "synthetic-intent-002",
+        "expected": [
+          [
+            "ORDER",
+            "MODIFY"
+          ]
+        ],
+        "predicted": [
+          [
+            "ORDER",
+            "MODIFY"
+          ]
+        ],
+        "intent_set_match": true,
+        "slot_value_matches": {},
+        "clarification_match": true,
+        "passed": true
+      },
+      {
+        "id": "synthetic-intent-003",
+        "expected": [
+          [
+            "ORDER",
+            "CANCEL"
+          ]
+        ],
+        "predicted": [
+          [
+            "ORDER",
+            "CANCEL"
+          ]
+        ],
+        "intent_set_match": true,
+        "slot_value_matches": {},
+        "clarification_match": true,
+        "passed": true
+      },
+      {
+        "id": "synthetic-intent-004",
+        "expected": [
+          [
+            "AFTER_SALES",
+            "APPLY"
+          ]
+        ],
+        "predicted": [
+          [
+            "AFTER_SALES",
+            "APPLY"
+          ]
+        ],
+        "intent_set_match": true,
+        "slot_value_matches": {},
+        "clarification_match": true,
+        "passed": true
+      },
+      {
+        "id": "synthetic-intent-005",
+        "expected": [
+          [
+            "AFTER_SALES",
+            "CONSULT"
+          ]
+        ],
+        "predicted": [
+          [
+            "AFTER_SALES",
+            "APPLY"
+          ]
+        ],
+        "intent_set_match": false,
+        "slot_value_matches": {},
+        "clarification_match": true,
+        "passed": false
+      },
+      {
+        "id": "synthetic-intent-006",
+        "expected": [
+          [
+            "POLICY",
+            "CONSULT"
+          ]
+        ],
+        "predicted": [
+          [
+            "POLICY",
+            "CONSULT"
+          ]
+        ],
+        "intent_set_match": true,
+        "slot_value_matches": {},
+        "clarification_match": true,
+        "passed": true
+      },
+      {
+        "id": "synthetic-intent-007",
+        "expected": [
+          [
+            "LOGISTICS",
+            "QUERY"
+          ]
+        ],
+        "predicted": [
+          [
+            "LOGISTICS",
+            "QUERY"
+          ]
+        ],
+        "intent_set_match": true,
+        "slot_value_matches": {},
+        "clarification_match": true,
+        "passed": true
+      },
+      {
+        "id": "synthetic-intent-008",
+        "expected": [
+          [
+            "ACCOUNT",
+            "QUERY"
+          ]
+        ],
+        "predicted": [
+          [
+            "ACCOUNT",
+            "QUERY"
+          ]
+        ],
+        "intent_set_match": true,
+        "slot_value_matches": {},
+        "clarification_match": true,
+        "passed": true
+      },
+      {
+        "id": "synthetic-intent-009",
+        "expected": [
+          [
+            "ACCOUNT",
+            "MODIFY"
+          ]
+        ],
+        "predicted": [
+          [
+            "ACCOUNT",
+            "MODIFY"
+          ]
+        ],
+        "intent_set_match": true,
+        "slot_value_matches": {},
+        "clarification_match": true,
+        "passed": true
+      },
+      {
+        "id": "synthetic-intent-010",
+        "expected": [
+          [
+            "PAYMENT",
+            "QUERY"
+          ]
+        ],
+        "predicted": [
+          [
+            "PAYMENT",
+            "QUERY"
+          ]
+        ],
+        "intent_set_match": true,
+        "slot_value_matches": {},
+        "clarification_match": true,
+        "passed": true
+      },
+      {
+        "id": "synthetic-intent-011",
+        "expected": [
+          [
+            "PRODUCT",
+            "QUERY"
+          ]
+        ],
+        "predicted": [
+          [
+            "PRODUCT",
+            "QUERY"
+          ]
+        ],
+        "intent_set_match": true,
+        "slot_value_matches": {},
+        "clarification_match": true,
+        "passed": true
+      },
+      {
+        "id": "synthetic-intent-012",
+        "expected": [
+          [
+            "PRODUCT",
+            "COMPARE"
+          ]
+        ],
+        "predicted": [
+          [
+            "PRODUCT",
+            "COMPARE"
+          ]
+        ],
+        "intent_set_match": true,
+        "slot_value_matches": {},
+        "clarification_match": true,
+        "passed": true
+      },
+      {
+        "id": "synthetic-intent-013",
+        "expected": [
+          [
+            "CART",
+            "QUERY"
+          ]
+        ],
+        "predicted": [
+          [
+            "OTHER",
+            "CONSULT"
+          ]
+        ],
+        "intent_set_match": false,
+        "slot_value_matches": {},
+        "clarification_match": true,
+        "passed": false
+      },
+      {
+        "id": "synthetic-intent-014",
+        "expected": [
+          [
+            "CART",
+            "ADD"
+          ]
+        ],
+        "predicted": [
+          [
+            "CART",
+            "ADD"
+          ]
+        ],
+        "intent_set_match": true,
+        "slot_value_matches": {},
+        "clarification_match": true,
+        "passed": true
+      },
+      {
+        "id": "synthetic-intent-015",
+        "expected": [
+          [
+            "CART",
+            "REMOVE"
+          ]
+        ],
+        "predicted": [
+          [
+            "OTHER",
+            "CONSULT"
+          ]
+        ],
+        "intent_set_match": false,
+        "slot_value_matches": {},
+        "clarification_match": true,
+        "passed": false
+      },
+      {
+        "id": "synthetic-intent-016",
+        "expected": [
+          [
+            "COMPLAINT",
+            "APPLY"
+          ]
+        ],
+        "predicted": [
+          [
+            "COMPLAINT",
+            "APPLY"
+          ]
+        ],
+        "intent_set_match": true,
+        "slot_value_matches": {},
+        "clarification_match": true,
+        "passed": true
+      },
+      {
+        "id": "synthetic-intent-017",
+        "expected": [
+          [
+            "COMPLAINT",
+            "QUERY"
+          ]
+        ],
+        "predicted": [
+          [
+            "COMPLAINT",
+            "APPLY"
+          ]
+        ],
+        "intent_set_match": false,
+        "slot_value_matches": {},
+        "clarification_match": true,
+        "passed": false
+      },
+      {
+        "id": "synthetic-intent-018",
+        "expected": [
+          [
+            "ORDER",
+            "QUERY"
+          ],
+          [
+            "POLICY",
+            "CONSULT"
+          ]
+        ],
+        "predicted": [
+          [
+            "ORDER",
+            "QUERY"
+          ],
+          [
+            "POLICY",
+            "CONSULT"
+          ]
+        ],
+        "intent_set_match": true,
+        "slot_value_matches": {},
+        "clarification_match": true,
+        "passed": true
+      },
+      {
+        "id": "synthetic-intent-019",
+        "expected": [
+          [
+            "ORDER",
+            "QUERY"
+          ]
+        ],
+        "predicted": [
+          [
+            "ORDER",
+            "QUERY"
+          ]
+        ],
+        "intent_set_match": true,
+        "slot_value_matches": {},
+        "clarification_match": false,
+        "passed": false
+      }
+    ]
+  }
+}

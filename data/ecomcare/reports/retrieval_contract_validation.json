@@ -1,0 +1,24 @@
+{
+  "project": "EcomCare",
+  "kind": "retrieval",
+  "engine": "validate",
+  "status": "validated_only",
+  "timestamp_utc": "2026-11-27T06:07:04.846536+00:00",
+  "dataset": "retrieval_contract_examples.jsonl",
+  "dataset_sha256": "09e2a7858b952032721073820a2965a5b9db9c7cb622a652f1349322a25369d4",
+  "validation": {
+    "total": 3,
+    "origins": {
+      "synthetic": 3
+    },
+    "domain_coverage": {},
+    "sub_intent_coverage": {},
+    "missing_sub_intents": [],
+    "duplicate_check": "passed",
+    "prompt_overlap_check": "passed",
+    "leakage_limit": "Exact normalized query, source ID and dialogue ID only; human review still required."
+  },
+  "limitations": [
+    "Synthetic smoke cases are regression fixtures; interpret scores within the recorded dataset and engine scope."
+  ]
+}
