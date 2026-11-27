@@ -32,7 +32,7 @@ uv run pytest --unit @cases -q --junitxml=docs/ecomcare/unit-results.xml
 
 - `npm test`：2个文件，6项测试通过。
 - `npm run lint`：通过。
-- `npm run build`：TypeScript检查和Vite生产构建通过；预构建结果保存在 `frontend/dist/`。
+- `npm run build`：TypeScript检查和Vite生产构建通过；可在 `frontend/` 执行 `npm run build` 生成 `dist/`。
 - 上游构建插件的esbuild弃用提示与Browserslist数据库更新提示仍存在，不影响本次构建结果。
 
 未运行浏览器登录、真实SSE对话或人工退款审批的端到端测试。
